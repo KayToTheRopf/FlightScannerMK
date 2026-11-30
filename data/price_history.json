@@ -10,187 +10,187 @@
     },
     "FMM-BBU": {
       "destination_name": "Bukarest",
-      "avg_price_eur": 85.73,
+      "avg_price_eur": 85.61,
       "min_price_eur": 29.98,
       "max_price_eur": 153.41,
-      "observations": 2482,
-      "last_seen_utc": "2026-11-29T23:47:07.846561+00:00"
+      "observations": 2541,
+      "last_seen_utc": "2026-11-30T19:59:38.504896+00:00"
     },
     "FMM-ALC": {
       "destination_name": "Alicante",
-      "avg_price_eur": 125.36,
+      "avg_price_eur": 126.91,
       "min_price_eur": 34.98,
       "max_price_eur": 192.0,
-      "observations": 4559,
-      "last_seen_utc": "2026-11-29T23:47:07.846844+00:00"
+      "observations": 4666,
+      "last_seen_utc": "2026-11-30T19:59:38.505059+00:00"
     },
     "FMM-AGP": {
       "destination_name": "Málaga",
-      "avg_price_eur": 123.79,
+      "avg_price_eur": 125.1,
       "min_price_eur": 33.98,
       "max_price_eur": 183.0,
-      "observations": 4444,
-      "last_seen_utc": "2026-11-29T23:47:07.846907+00:00"
+      "observations": 4548,
+      "last_seen_utc": "2026-11-30T19:59:38.505444+00:00"
     },
     "FMM-BDS": {
       "destination_name": "Brindisi",
-      "avg_price_eur": 111.67,
+      "avg_price_eur": 115.65,
       "min_price_eur": 70.98,
       "max_price_eur": 153.98,
-      "observations": 914,
-      "last_seen_utc": "2026-11-29T23:47:07.846661+00:00"
+      "observations": 945,
+      "last_seen_utc": "2026-11-30T19:59:38.505047+00:00"
     },
     "FMM-MLA": {
       "destination_name": "Malta",
-      "avg_price_eur": 111.13,
+      "avg_price_eur": 112.22,
       "min_price_eur": 36.0,
       "max_price_eur": 228.0,
-      "observations": 70,
-      "last_seen_utc": "2026-11-29T23:47:07.847495+00:00"
+      "observations": 72,
+      "last_seen_utc": "2026-11-30T19:59:38.506343+00:00"
     },
     "FMM-CTA": {
       "destination_name": "Catania (Sizilien)",
       "avg_price_eur": 109.94,
       "min_price_eur": 40.0,
       "max_price_eur": 224.0,
-      "observations": 69,
-      "last_seen_utc": "2026-11-29T23:47:07.846786+00:00"
+      "observations": 70,
+      "last_seen_utc": "2026-11-30T19:59:38.505731+00:00"
     },
     "FMM-KRK": {
       "destination_name": "Krakau",
-      "avg_price_eur": 85.01,
+      "avg_price_eur": 83.01,
       "min_price_eur": 41.0,
       "max_price_eur": 155.0,
-      "observations": 54,
-      "last_seen_utc": "2026-11-29T23:47:07.846711+00:00"
+      "observations": 55,
+      "last_seen_utc": "2026-11-30T19:59:38.505133+00:00"
     },
     "FMM-SCV": {
       "destination_name": "SCV",
-      "avg_price_eur": 91.06,
+      "avg_price_eur": 92.85,
       "min_price_eur": 45.0,
       "max_price_eur": 161.0,
-      "observations": 85,
-      "last_seen_utc": "2026-11-29T23:47:07.847281+00:00"
+      "observations": 87,
+      "last_seen_utc": "2026-11-30T19:59:38.506029+00:00"
     },
     "FMM-TGD": {
       "destination_name": "Podgorica",
-      "avg_price_eur": 74.25,
+      "avg_price_eur": 73.76,
       "min_price_eur": 48.0,
       "max_price_eur": 156.0,
-      "observations": 62,
-      "last_seen_utc": "2026-11-29T23:47:07.846865+00:00"
+      "observations": 63,
+      "last_seen_utc": "2026-11-30T19:59:38.505349+00:00"
     },
     "FMM-TNG": {
       "destination_name": "Tanger",
-      "avg_price_eur": 54.59,
+      "avg_price_eur": 54.18,
       "min_price_eur": 42.0,
       "max_price_eur": 117.0,
-      "observations": 54,
-      "last_seen_utc": "2026-11-29T23:47:07.846727+00:00"
+      "observations": 55,
+      "last_seen_utc": "2026-11-30T19:59:38.505162+00:00"
     },
     "FMM-SOF": {
       "destination_name": "Sofia",
-      "avg_price_eur": 80.82,
+      "avg_price_eur": 80.78,
       "min_price_eur": 54.0,
       "max_price_eur": 176.0,
-      "observations": 63,
-      "last_seen_utc": "2026-11-29T23:47:07.846936+00:00"
+      "observations": 64,
+      "last_seen_utc": "2026-11-30T19:59:38.505512+00:00"
     },
     "FMM-PMI": {
       "destination_name": "Palma de Mallorca",
-      "avg_price_eur": 138.79,
+      "avg_price_eur": 139.19,
       "min_price_eur": 56.0,
       "max_price_eur": 271.0,
-      "observations": 174,
-      "last_seen_utc": "2026-11-29T23:47:07.847610+00:00"
+      "observations": 179,
+      "last_seen_utc": "2026-11-30T19:59:38.506561+00:00"
     },
     "FMM-OPO": {
       "destination_name": "Porto",
-      "avg_price_eur": 105.77,
+      "avg_price_eur": 107.7,
       "min_price_eur": 47.0,
       "max_price_eur": 212.0,
-      "observations": 96,
-      "last_seen_utc": "2026-11-29T23:47:07.847624+00:00"
+      "observations": 99,
+      "last_seen_utc": "2026-11-30T19:59:38.506579+00:00"
     },
     "FMM-LON": {
       "destination_name": "LON",
-      "avg_price_eur": 71.6,
+      "avg_price_eur": 69.66,
       "min_price_eur": 34.0,
       "max_price_eur": 141.0,
-      "observations": 122,
-      "last_seen_utc": "2026-11-29T23:47:07.846919+00:00"
+      "observations": 125,
+      "last_seen_utc": "2026-11-30T19:59:38.505489+00:00"
     },
     "FMM-RMO": {
       "destination_name": "RMO",
-      "avg_price_eur": 102.2,
+      "avg_price_eur": 101.55,
       "min_price_eur": 56.0,
       "max_price_eur": 141.0,
-      "observations": 120,
-      "last_seen_utc": "2026-11-29T23:47:07.847235+00:00"
+      "observations": 124,
+      "last_seen_utc": "2026-11-30T19:59:38.505971+00:00"
     },
     "FMM-BEG": {
       "destination_name": "Belgrad",
-      "avg_price_eur": 98.55,
+      "avg_price_eur": 98.17,
       "min_price_eur": 54.0,
       "max_price_eur": 189.0,
-      "observations": 132,
-      "last_seen_utc": "2026-11-29T23:47:07.847298+00:00"
+      "observations": 135,
+      "last_seen_utc": "2026-11-30T19:59:38.506065+00:00"
     },
     "FMM-ROM": {
       "destination_name": "ROM",
-      "avg_price_eur": 106.31,
+      "avg_price_eur": 103.86,
       "min_price_eur": 47.0,
       "max_price_eur": 218.0,
-      "observations": 543,
-      "last_seen_utc": "2026-11-29T23:47:07.847252+00:00"
+      "observations": 548,
+      "last_seen_utc": "2026-11-30T19:59:38.505994+00:00"
     },
     "FMM-PRN": {
       "destination_name": "Pristina",
-      "avg_price_eur": 76.83,
+      "avg_price_eur": 75.93,
       "min_price_eur": 48.0,
       "max_price_eur": 120.0,
-      "observations": 64,
-      "last_seen_utc": "2026-11-29T23:47:07.847019+00:00"
+      "observations": 67,
+      "last_seen_utc": "2026-11-30T19:59:38.505635+00:00"
     },
     "FMM-SKP": {
       "destination_name": "Skopje",
-      "avg_price_eur": 74.88,
+      "avg_price_eur": 74.41,
       "min_price_eur": 48.0,
       "max_price_eur": 98.0,
-      "observations": 81,
-      "last_seen_utc": "2026-11-29T23:47:07.846885+00:00"
+      "observations": 82,
+      "last_seen_utc": "2026-11-30T19:59:38.505410+00:00"
     },
     "FMM-EVN": {
       "destination_name": "EVN",
-      "avg_price_eur": 100.86,
+      "avg_price_eur": 100.98,
       "min_price_eur": 68.0,
       "max_price_eur": 256.0,
-      "observations": 194,
-      "last_seen_utc": "2026-11-29T23:47:07.847269+00:00"
+      "observations": 199,
+      "last_seen_utc": "2026-11-30T19:59:38.506017+00:00"
     },
     "MUC-LON": {
       "destination_name": "LON",
-      "avg_price_eur": 152.77,
+      "avg_price_eur": 150.69,
       "min_price_eur": 82.0,
       "max_price_eur": 258.0,
-      "observations": 91,
-      "last_seen_utc": "2026-11-27T01:32:39.308264+00:00"
+      "observations": 92,
+      "last_seen_utc": "2026-11-30T19:59:38.505676+00:00"
     },
     "FMM-TIA": {
       "destination_name": "Tirana",
-      "avg_price_eur": 64.86,
+      "avg_price_eur": 62.5,
       "min_price_eur": 36.0,
       "max_price_eur": 163.0,
-      "observations": 50,
-      "last_seen_utc": "2026-11-29T23:47:07.846695+00:00"
+      "observations": 52,
+      "last_seen_utc": "2026-11-30T19:59:38.505105+00:00"
     },
     "FMM-TCI": {
       "destination_name": "TCI",
-      "avg_price_eur": 161.97,
+      "avg_price_eur": 161.73,
       "min_price_eur": 82.0,
       "max_price_eur": 328.0,
-      "observations": 419,
-      "last_seen_utc": "2026-11-29T23:47:07.847726+00:00"
+      "observations": 437,
+      "last_seen_utc": "2026-11-30T19:59:38.506718+00:00"
     },
     "MUC-SXB": {
       "destination_name": "SXB",
@@ -202,59 +202,59 @@
     },
     "FMM-BRI": {
       "destination_name": "Bari",
-      "avg_price_eur": 104.31,
+      "avg_price_eur": 106.79,
       "min_price_eur": 98.0,
       "max_price_eur": 139.0,
-      "observations": 13,
-      "last_seen_utc": "2026-11-29T23:47:07.847266+00:00"
+      "observations": 14,
+      "last_seen_utc": "2026-11-30T19:59:38.506012+00:00"
     },
     "MUC-LUX": {
       "destination_name": "LUX",
-      "avg_price_eur": 141.01,
+      "avg_price_eur": 141.15,
       "min_price_eur": 101.0,
       "max_price_eur": 172.0,
-      "observations": 82,
-      "last_seen_utc": "2026-11-29T23:47:07.847289+00:00"
+      "observations": 83,
+      "last_seen_utc": "2026-11-30T19:59:38.506042+00:00"
     },
     "MUC-BCN": {
       "destination_name": "Barcelona",
-      "avg_price_eur": 157.14,
+      "avg_price_eur": 155.24,
       "min_price_eur": 89.0,
       "max_price_eur": 285.0,
-      "observations": 849,
-      "last_seen_utc": "2026-11-29T23:47:07.847657+00:00"
+      "observations": 866,
+      "last_seen_utc": "2026-11-30T19:59:38.506556+00:00"
     },
     "MUC-BEG": {
       "destination_name": "Belgrad",
-      "avg_price_eur": 115.84,
+      "avg_price_eur": 114.98,
       "min_price_eur": 99.0,
       "max_price_eur": 268.0,
-      "observations": 184,
-      "last_seen_utc": "2026-11-29T23:47:07.847238+00:00"
+      "observations": 189,
+      "last_seen_utc": "2026-11-30T19:59:38.505842+00:00"
     },
     "FMM-PFO": {
       "destination_name": "Paphos",
-      "avg_price_eur": 129.58,
-      "min_price_eur": 87.0,
+      "avg_price_eur": 126.22,
+      "min_price_eur": 69.0,
       "max_price_eur": 187.0,
-      "observations": 73,
-      "last_seen_utc": "2026-11-29T23:47:07.847187+00:00"
+      "observations": 76,
+      "last_seen_utc": "2026-11-30T19:59:38.505892+00:00"
     },
     "FMM-DUB": {
       "destination_name": "Dublin",
-      "avg_price_eur": 132.4,
+      "avg_price_eur": 133.05,
       "min_price_eur": 80.0,
       "max_price_eur": 223.0,
-      "observations": 80,
-      "last_seen_utc": "2026-11-29T23:47:07.847473+00:00"
+      "observations": 82,
+      "last_seen_utc": "2026-11-30T19:59:38.506308+00:00"
     },
     "MUC-IST": {
       "destination_name": "Istanbul",
-      "avg_price_eur": 121.11,
+      "avg_price_eur": 122.57,
       "min_price_eur": 95.0,
       "max_price_eur": 231.0,
-      "observations": 222,
-      "last_seen_utc": "2026-11-29T23:47:07.847481+00:00"
+      "observations": 226,
+      "last_seen_utc": "2026-11-30T19:59:38.506322+00:00"
     },
     "FMM-SKG": {
       "destination_name": "Thessaloniki",
@@ -266,11 +266,11 @@
     },
     "MUC-PMI": {
       "destination_name": "Palma de Mallorca",
-      "avg_price_eur": 176.46,
+      "avg_price_eur": 173.8,
       "min_price_eur": 100.0,
       "max_price_eur": 311.0,
-      "observations": 415,
-      "last_seen_utc": "2026-11-29T23:47:07.847679+00:00"
+      "observations": 426,
+      "last_seen_utc": "2026-11-30T19:59:38.506670+00:00"
     },
     "MUC-ZAG": {
       "destination_name": "Zagreb",
@@ -282,107 +282,107 @@
     },
     "MUC-ROM": {
       "destination_name": "ROM",
-      "avg_price_eur": 177.7,
+      "avg_price_eur": 178.83,
       "min_price_eur": 61.0,
       "max_price_eur": 484.0,
-      "observations": 903,
-      "last_seen_utc": "2026-11-29T23:47:07.847748+00:00"
+      "observations": 918,
+      "last_seen_utc": "2026-11-30T19:59:38.506751+00:00"
     },
     "MUC-DUB": {
       "destination_name": "Dublin",
-      "avg_price_eur": 164.12,
+      "avg_price_eur": 160.67,
       "min_price_eur": 77.0,
       "max_price_eur": 227.0,
-      "observations": 129,
-      "last_seen_utc": "2026-11-29T23:47:07.847671+00:00"
+      "observations": 132,
+      "last_seen_utc": "2026-11-30T19:59:38.506330+00:00"
     },
     "MUC-ALC": {
       "destination_name": "Alicante",
-      "avg_price_eur": 181.53,
+      "avg_price_eur": 180.12,
       "min_price_eur": 117.0,
       "max_price_eur": 206.0,
-      "observations": 32,
-      "last_seen_utc": "2026-11-29T23:47:07.847347+00:00"
+      "observations": 33,
+      "last_seen_utc": "2026-11-30T19:59:38.506113+00:00"
     },
     "MUC-BUH": {
       "destination_name": "BUH",
-      "avg_price_eur": 158.08,
+      "avg_price_eur": 157.41,
       "min_price_eur": 104.0,
       "max_price_eur": 252.0,
-      "observations": 100,
-      "last_seen_utc": "2026-11-29T23:47:07.847286+00:00"
+      "observations": 101,
+      "last_seen_utc": "2026-11-30T19:59:38.506038+00:00"
     },
     "MUC-EDI": {
       "destination_name": "Edinburgh",
-      "avg_price_eur": 120.38,
+      "avg_price_eur": 120.08,
       "min_price_eur": 94.0,
       "max_price_eur": 289.0,
-      "observations": 47,
-      "last_seen_utc": "2026-11-29T23:47:07.847134+00:00"
+      "observations": 48,
+      "last_seen_utc": "2026-11-30T19:59:38.505775+00:00"
     },
     "FMM-VAR": {
       "destination_name": "Varna",
-      "avg_price_eur": 160.35,
+      "avg_price_eur": 163.11,
       "min_price_eur": 90.0,
       "max_price_eur": 275.0,
-      "observations": 54,
-      "last_seen_utc": "2026-11-29T23:47:07.847737+00:00"
+      "observations": 56,
+      "last_seen_utc": "2026-11-30T19:59:38.506735+00:00"
     },
     "MUC-ATH": {
       "destination_name": "Athen",
-      "avg_price_eur": 202.83,
+      "avg_price_eur": 203.1,
       "min_price_eur": 125.0,
       "max_price_eur": 329.0,
-      "observations": 560,
-      "last_seen_utc": "2026-11-29T23:47:07.847742+00:00"
+      "observations": 570,
+      "last_seen_utc": "2026-11-30T19:59:38.506743+00:00"
     },
     "MUC-MAN": {
       "destination_name": "Manchester",
-      "avg_price_eur": 125.14,
+      "avg_price_eur": 123.85,
       "min_price_eur": 98.0,
       "max_price_eur": 247.0,
-      "observations": 72,
-      "last_seen_utc": "2026-11-29T23:47:07.846968+00:00"
+      "observations": 73,
+      "last_seen_utc": "2026-11-30T19:59:38.505570+00:00"
     },
     "FMM-BUD": {
       "destination_name": "Budapest",
-      "avg_price_eur": 87.09,
+      "avg_price_eur": 85.46,
       "min_price_eur": 60.0,
       "max_price_eur": 191.0,
-      "observations": 74,
-      "last_seen_utc": "2026-11-29T23:47:07.846922+00:00"
+      "observations": 76,
+      "last_seen_utc": "2026-11-30T19:59:38.505493+00:00"
     },
     "MUC-AGP": {
       "destination_name": "Málaga",
-      "avg_price_eur": 157.01,
+      "avg_price_eur": 155.48,
       "min_price_eur": 137.0,
       "max_price_eur": 211.0,
-      "observations": 70,
-      "last_seen_utc": "2026-11-29T23:47:07.847284+00:00"
+      "observations": 72,
+      "last_seen_utc": "2026-11-30T19:59:38.506034+00:00"
     },
     "MUC-PRN": {
       "destination_name": "Pristina",
-      "avg_price_eur": 161.16,
+      "avg_price_eur": 158.39,
       "min_price_eur": 103.0,
       "max_price_eur": 411.0,
-      "observations": 40,
-      "last_seen_utc": "2026-11-29T23:47:07.847000+00:00"
+      "observations": 41,
+      "last_seen_utc": "2026-11-30T19:59:38.505607+00:00"
     },
     "MUC-MIL": {
       "destination_name": "MIL",
-      "avg_price_eur": 148.47,
+      "avg_price_eur": 148.85,
       "min_price_eur": 134.0,
       "max_price_eur": 191.0,
-      "observations": 104,
-      "last_seen_utc": "2026-11-29T23:47:07.847355+00:00"
+      "observations": 106,
+      "last_seen_utc": "2026-11-30T19:59:38.506126+00:00"
     },
     "FMM-KUT": {
       "destination_name": "KUT",
-      "avg_price_eur": 149.38,
+      "avg_price_eur": 148.03,
       "min_price_eur": 95.0,
       "max_price_eur": 244.0,
-      "observations": 123,
-      "last_seen_utc": "2026-11-29T23:47:07.847635+00:00"
+      "observations": 127,
+      "last_seen_utc": "2026-11-30T19:59:38.506644+00:00"
     },
     "FMM-WRO": {
       "destination_name": "WRO",
@@ -402,11 +402,11 @@
     },
     "FMM-WAW": {
       "destination_name": "Warschau",
-      "avg_price_eur": 145.07,
+      "avg_price_eur": 145.11,
       "min_price_eur": 143.0,
       "max_price_eur": 147.0,
-      "observations": 23,
-      "last_seen_utc": "2026-11-28T01:13:53.956687+00:00"
+      "observations": 24,
+      "last_seen_utc": "2026-11-30T19:59:38.506060+00:00"
     },
     "MUC-IBZ": {
       "destination_name": "Ibiza",
@@ -418,35 +418,35 @@
     },
     "MUC-MAD": {
       "destination_name": "Madrid",
-      "avg_price_eur": 170.18,
+      "avg_price_eur": 169.77,
       "min_price_eur": 127.0,
       "max_price_eur": 190.0,
-      "observations": 74,
-      "last_seen_utc": "2026-11-29T23:47:07.847506+00:00"
+      "observations": 76,
+      "last_seen_utc": "2026-11-30T19:59:38.506357+00:00"
     },
     "MUC-PAR": {
       "destination_name": "PAR",
-      "avg_price_eur": 182.18,
+      "avg_price_eur": 181.0,
       "min_price_eur": 138.0,
       "max_price_eur": 233.0,
-      "observations": 168,
-      "last_seen_utc": "2026-11-29T23:47:07.847696+00:00"
+      "observations": 171,
+      "last_seen_utc": "2026-11-30T19:59:38.506404+00:00"
     },
     "MUC-TUN": {
       "destination_name": "TUN",
-      "avg_price_eur": 179.86,
+      "avg_price_eur": 179.63,
       "min_price_eur": 155.0,
       "max_price_eur": 241.0,
-      "observations": 65,
-      "last_seen_utc": "2026-11-29T23:47:07.847479+00:00"
+      "observations": 66,
+      "last_seen_utc": "2026-11-30T19:59:38.506318+00:00"
     },
     "MUC-AYT": {
       "destination_name": "Antalya",
-      "avg_price_eur": 185.86,
-      "min_price_eur": 140.0,
+      "avg_price_eur": 179.73,
+      "min_price_eur": 138.0,
       "max_price_eur": 310.0,
-      "observations": 199,
-      "last_seen_utc": "2026-11-29T23:47:07.847517+00:00"
+      "observations": 203,
+      "last_seen_utc": "2026-11-30T19:59:38.506259+00:00"
     },
     "MUC-TOS": {
       "destination_name": "TOS",
@@ -458,19 +458,19 @@
     },
     "MUC-VIE": {
       "destination_name": "Wien",
-      "avg_price_eur": 165.82,
+      "avg_price_eur": 166.02,
       "min_price_eur": 157.0,
       "max_price_eur": 210.0,
-      "observations": 49,
-      "last_seen_utc": "2026-11-29T23:47:07.847447+00:00"
+      "observations": 50,
+      "last_seen_utc": "2026-11-30T19:59:38.506277+00:00"
     },
     "MUC-RIX": {
       "destination_name": "Riga",
-      "avg_price_eur": 181.7,
+      "avg_price_eur": 181.86,
       "min_price_eur": 160.0,
       "max_price_eur": 195.0,
-      "observations": 50,
-      "last_seen_utc": "2026-11-29T23:47:07.847523+00:00"
+      "observations": 51,
+      "last_seen_utc": "2026-11-30T19:59:38.506391+00:00"
     },
     "MUC-BER": {
       "destination_name": "BER",
@@ -546,35 +546,35 @@
     },
     "MUC-BRU": {
       "destination_name": "Brüssel",
-      "avg_price_eur": 181.36,
+      "avg_price_eur": 182.2,
       "min_price_eur": 168.0,
       "max_price_eur": 199.0,
-      "observations": 41,
-      "last_seen_utc": "2026-11-29T23:47:07.847588+00:00"
+      "observations": 42,
+      "last_seen_utc": "2026-11-30T19:59:38.506502+00:00"
     },
     "MUC-SKG": {
       "destination_name": "Thessaloniki",
-      "avg_price_eur": 168.75,
+      "avg_price_eur": 166.95,
       "min_price_eur": 132.0,
       "max_price_eur": 243.0,
-      "observations": 64,
-      "last_seen_utc": "2026-11-29T23:47:07.847424+00:00"
+      "observations": 66,
+      "last_seen_utc": "2026-11-30T19:59:38.506236+00:00"
     },
     "MUC-SSH": {
       "destination_name": "SSH",
-      "avg_price_eur": 232.82,
+      "avg_price_eur": 230.97,
       "min_price_eur": 170.0,
       "max_price_eur": 389.0,
-      "observations": 99,
-      "last_seen_utc": "2026-11-29T23:47:07.847687+00:00"
+      "observations": 100,
+      "last_seen_utc": "2026-11-30T19:59:38.506459+00:00"
     },
     "MUC-TCI": {
       "destination_name": "TCI",
-      "avg_price_eur": 238.08,
+      "avg_price_eur": 247.31,
       "min_price_eur": 102.0,
       "max_price_eur": 393.0,
-      "observations": 1312,
-      "last_seen_utc": "2026-11-29T23:47:07.847792+00:00"
+      "observations": 1347,
+      "last_seen_utc": "2026-11-30T19:59:38.506839+00:00"
     },
     "FMM-IST": {
       "destination_name": "Istanbul",
@@ -594,19 +594,19 @@
     },
     "MUC-TBS": {
       "destination_name": "TBS",
-      "avg_price_eur": 257.03,
+      "avg_price_eur": 259.08,
       "min_price_eur": 173.0,
       "max_price_eur": 383.0,
-      "observations": 172,
-      "last_seen_utc": "2026-11-29T23:47:07.847786+00:00"
+      "observations": 175,
+      "last_seen_utc": "2026-11-30T19:59:38.506822+00:00"
     },
     "MUC-HRG": {
       "destination_name": "HRG",
-      "avg_price_eur": 224.7,
+      "avg_price_eur": 220.48,
       "min_price_eur": 142.0,
       "max_price_eur": 354.0,
-      "observations": 135,
-      "last_seen_utc": "2026-11-29T23:47:07.847677+00:00"
+      "observations": 137,
+      "last_seen_utc": "2026-11-30T19:59:38.506426+00:00"
     },
     "MUC-WRO": {
       "destination_name": "WRO",
@@ -618,51 +618,51 @@
     },
     "MUC-DBV": {
       "destination_name": "Dubrovnik",
-      "avg_price_eur": 177.46,
+      "avg_price_eur": 177.86,
       "min_price_eur": 177.0,
       "max_price_eur": 183.0,
-      "observations": 13,
-      "last_seen_utc": "2026-11-29T23:47:07.847514+00:00"
+      "observations": 14,
+      "last_seen_utc": "2026-11-30T19:59:38.506378+00:00"
     },
     "MUC-LIS": {
       "destination_name": "Lissabon",
-      "avg_price_eur": 250.52,
-      "min_price_eur": 155.0,
+      "avg_price_eur": 262.05,
+      "min_price_eur": 145.0,
       "max_price_eur": 410.0,
-      "observations": 623,
-      "last_seen_utc": "2026-11-29T23:47:07.847781+00:00"
+      "observations": 637,
+      "last_seen_utc": "2026-11-30T19:59:38.506809+00:00"
     },
     "MUC-DRS": {
       "destination_name": "DRS",
-      "avg_price_eur": 176.18,
+      "avg_price_eur": 185.41,
       "min_price_eur": 171.0,
-      "max_price_eur": 181.0,
-      "observations": 23,
-      "last_seen_utc": "2026-11-29T23:47:07.847464+00:00"
+      "max_price_eur": 375.0,
+      "observations": 25,
+      "last_seen_utc": "2026-11-30T19:59:38.506818+00:00"
     },
     "MUC-FUE": {
       "destination_name": "Fuerteventura",
-      "avg_price_eur": 192.86,
-      "min_price_eur": 171.0,
+      "avg_price_eur": 191.48,
+      "min_price_eur": 156.0,
       "max_price_eur": 290.0,
-      "observations": 38,
-      "last_seen_utc": "2026-11-29T23:47:07.847458+00:00"
+      "observations": 40,
+      "last_seen_utc": "2026-11-30T19:59:38.506507+00:00"
     },
     "MUC-WAW": {
       "destination_name": "Warschau",
-      "avg_price_eur": 165.33,
+      "avg_price_eur": 163.79,
       "min_price_eur": 129.0,
       "max_price_eur": 210.0,
-      "observations": 72,
-      "last_seen_utc": "2026-11-29T23:47:07.847244+00:00"
+      "observations": 73,
+      "last_seen_utc": "2026-11-30T19:59:38.505980+00:00"
     },
     "MUC-RAK": {
       "destination_name": "Marrakesch",
-      "avg_price_eur": 185.57,
+      "avg_price_eur": 183.88,
       "min_price_eur": 146.0,
       "max_price_eur": 252.0,
-      "observations": 53,
-      "last_seen_utc": "2026-11-29T23:47:07.847315+00:00"
+      "observations": 54,
+      "last_seen_utc": "2026-11-30T19:59:38.506100+00:00"
     },
     "MUC-LYS": {
       "destination_name": "LYS",
@@ -682,11 +682,11 @@
     },
     "MUC-VNO": {
       "destination_name": "Vilnius",
-      "avg_price_eur": 185.27,
+      "avg_price_eur": 186.0,
       "min_price_eur": 155.0,
       "max_price_eur": 208.0,
-      "observations": 86,
-      "last_seen_utc": "2026-11-29T23:47:07.847580+00:00"
+      "observations": 88,
+      "last_seen_utc": "2026-11-30T19:59:38.506489+00:00"
     },
     "MUC-LCG": {
       "destination_name": "LCG",
@@ -698,11 +698,11 @@
     },
     "MUC-VLC": {
       "destination_name": "Valencia",
-      "avg_price_eur": 179.98,
+      "avg_price_eur": 177.68,
       "min_price_eur": 149.0,
       "max_price_eur": 366.0,
-      "observations": 48,
-      "last_seen_utc": "2026-11-29T23:47:07.847484+00:00"
+      "observations": 51,
+      "last_seen_utc": "2026-11-30T19:59:38.506326+00:00"
     },
     "MUC-CAI": {
       "destination_name": "CAI",
@@ -714,19 +714,19 @@
     },
     "MUC-LCA": {
       "destination_name": "Larnaka",
-      "avg_price_eur": 222.92,
+      "avg_price_eur": 224.26,
       "min_price_eur": 183.0,
       "max_price_eur": 277.0,
-      "observations": 97,
-      "last_seen_utc": "2026-11-29T23:47:07.847715+00:00"
+      "observations": 98,
+      "last_seen_utc": "2026-11-30T19:59:38.506709+00:00"
     },
     "MUC-MLA": {
       "destination_name": "Malta",
-      "avg_price_eur": 176.77,
+      "avg_price_eur": 176.24,
       "min_price_eur": 148.0,
       "max_price_eur": 251.0,
-      "observations": 67,
-      "last_seen_utc": "2026-11-29T23:47:07.847718+00:00"
+      "observations": 70,
+      "last_seen_utc": "2026-11-30T19:59:38.506369+00:00"
     },
     "FMM-TZL": {
       "destination_name": "TZL",
@@ -738,11 +738,11 @@
     },
     "MUC-OPO": {
       "destination_name": "Porto",
-      "avg_price_eur": 189.62,
+      "avg_price_eur": 188.35,
       "min_price_eur": 157.0,
       "max_price_eur": 266.0,
-      "observations": 66,
-      "last_seen_utc": "2026-11-29T23:47:07.847413+00:00"
+      "observations": 67,
+      "last_seen_utc": "2026-11-30T19:59:38.506209+00:00"
     },
     "FMM-BAK": {
       "destination_name": "BAK",
@@ -754,27 +754,27 @@
     },
     "FMM-LIS": {
       "destination_name": "Lissabon",
-      "avg_price_eur": 160.03,
+      "avg_price_eur": 161.31,
       "min_price_eur": 136.0,
       "max_price_eur": 223.0,
-      "observations": 25,
-      "last_seen_utc": "2026-11-28T15:59:10.410499+00:00"
+      "observations": 26,
+      "last_seen_utc": "2026-11-30T19:59:38.506400+00:00"
     },
     "MUC-CMN": {
       "destination_name": "CMN",
-      "avg_price_eur": 255.96,
+      "avg_price_eur": 257.33,
       "min_price_eur": 210.0,
       "max_price_eur": 319.0,
-      "observations": 45,
-      "last_seen_utc": "2026-11-29T23:47:07.847759+00:00"
+      "observations": 47,
+      "last_seen_utc": "2026-11-30T19:59:38.506764+00:00"
     },
     "MUC-ALY": {
       "destination_name": "ALY",
-      "avg_price_eur": 218.11,
+      "avg_price_eur": 217.0,
       "min_price_eur": 196.0,
       "max_price_eur": 231.0,
-      "observations": 19,
-      "last_seen_utc": "2026-11-29T23:47:07.847575+00:00"
+      "observations": 20,
+      "last_seen_utc": "2026-11-30T19:59:38.506481+00:00"
     },
     "MUC-SJJ": {
       "destination_name": "Sarajevo",
@@ -794,27 +794,27 @@
     },
     "MUC-GLA": {
       "destination_name": "GLA",
-      "avg_price_eur": 241.67,
+      "avg_price_eur": 240.26,
       "min_price_eur": 212.0,
       "max_price_eur": 250.0,
-      "observations": 28,
-      "last_seen_utc": "2026-11-29T23:47:07.847627+00:00"
+      "observations": 29,
+      "last_seen_utc": "2026-11-30T19:59:38.506583+00:00"
     },
     "MUC-LPA": {
       "destination_name": "Gran Canaria",
-      "avg_price_eur": 175.94,
+      "avg_price_eur": 173.75,
       "min_price_eur": 128.0,
       "max_price_eur": 247.0,
-      "observations": 42,
-      "last_seen_utc": "2026-11-29T23:47:07.847232+00:00"
+      "observations": 43,
+      "last_seen_utc": "2026-11-30T19:59:38.505962+00:00"
     },
     "MUC-EVN": {
       "destination_name": "EVN",
-      "avg_price_eur": 219.88,
+      "avg_price_eur": 221.24,
       "min_price_eur": 155.0,
       "max_price_eur": 373.0,
-      "observations": 108,
-      "last_seen_utc": "2026-11-29T23:47:07.847740+00:00"
+      "observations": 110,
+      "last_seen_utc": "2026-11-30T19:59:38.506739+00:00"
     },
     "MUC-NUE": {
       "destination_name": "NUE",
@@ -834,19 +834,19 @@
     },
     "MUC-SHJ": {
       "destination_name": "SHJ",
-      "avg_price_eur": 373.93,
+      "avg_price_eur": 376.7,
       "min_price_eur": 211.0,
       "max_price_eur": 432.0,
-      "observations": 81,
-      "last_seen_utc": "2026-11-29T23:47:07.847784+00:00"
+      "observations": 82,
+      "last_seen_utc": "2026-11-30T19:59:38.506853+00:00"
     },
     "MUC-REK": {
       "destination_name": "REK",
-      "avg_price_eur": 254.94,
+      "avg_price_eur": 253.09,
       "min_price_eur": 214.0,
       "max_price_eur": 369.0,
-      "observations": 56,
-      "last_seen_utc": "2026-11-29T23:47:07.847638+00:00"
+      "observations": 57,
+      "last_seen_utc": "2026-11-30T19:59:38.506597+00:00"
     },
     "MUC-PFO": {
       "destination_name": "Paphos",
@@ -874,43 +874,43 @@
     },
     "MUC-ALA": {
       "destination_name": "ALA",
-      "avg_price_eur": 427.08,
+      "avg_price_eur": 429.79,
       "min_price_eur": 321.0,
       "max_price_eur": 517.0,
-      "observations": 28,
-      "last_seen_utc": "2026-11-29T23:47:07.847821+00:00"
+      "observations": 29,
+      "last_seen_utc": "2026-11-30T19:59:38.506876+00:00"
     },
     "MUC-FNC": {
       "destination_name": "Madeira (Funchal)",
-      "avg_price_eur": 241.5,
+      "avg_price_eur": 239.14,
       "min_price_eur": 107.0,
       "max_price_eur": 370.0,
-      "observations": 92,
-      "last_seen_utc": "2026-11-29T23:47:07.847556+00:00"
+      "observations": 93,
+      "last_seen_utc": "2026-11-30T19:59:38.506444+00:00"
     },
     "MUC-BUS": {
       "destination_name": "BUS",
-      "avg_price_eur": 343.81,
+      "avg_price_eur": 344.1,
       "min_price_eur": 337.0,
       "max_price_eur": 350.0,
-      "observations": 21,
-      "last_seen_utc": "2026-11-29T23:47:07.847772+00:00"
+      "observations": 22,
+      "last_seen_utc": "2026-11-30T19:59:38.506795+00:00"
     },
     "MUC-LED": {
       "destination_name": "LED",
-      "avg_price_eur": 398.05,
+      "avg_price_eur": 404.63,
       "min_price_eur": 256.0,
-      "max_price_eur": 480.0,
-      "observations": 56,
-      "last_seen_utc": "2026-11-29T23:47:07.847815+00:00"
+      "max_price_eur": 521.0,
+      "observations": 58,
+      "last_seen_utc": "2026-11-30T19:59:38.506880+00:00"
     },
     "MUC-BAK": {
       "destination_name": "BAK",
-      "avg_price_eur": 276.36,
+      "avg_price_eur": 278.96,
       "min_price_eur": 175.0,
       "max_price_eur": 361.0,
-      "observations": 86,
-      "last_seen_utc": "2026-11-29T23:47:07.847764+00:00"
+      "observations": 87,
+      "last_seen_utc": "2026-11-30T19:59:38.506773+00:00"
     },
     "FMM-BUS": {
       "destination_name": "BUS",
@@ -922,11 +922,11 @@
     },
     "MUC-MOW": {
       "destination_name": "MOW",
-      "avg_price_eur": 465.59,
+      "avg_price_eur": 461.51,
       "min_price_eur": 379.0,
       "max_price_eur": 574.0,
-      "observations": 40,
-      "last_seen_utc": "2026-11-29T23:47:07.847813+00:00"
+      "observations": 42,
+      "last_seen_utc": "2026-11-30T19:59:38.506862+00:00"
     },
     "MUC-NQZ": {
       "destination_name": "NQZ",
@@ -954,11 +954,11 @@
     },
     "MUC-NYC": {
       "destination_name": "NYC",
-      "avg_price_eur": 398.71,
+      "avg_price_eur": 400.82,
       "min_price_eur": 340.0,
       "max_price_eur": 486.0,
-      "observations": 45,
-      "last_seen_utc": "2026-11-29T23:47:07.847807+00:00"
+      "observations": 46,
+      "last_seen_utc": "2026-11-30T19:59:38.506858+00:00"
     },
     "FMM-NQZ": {
       "destination_name": "NQZ",
@@ -978,19 +978,19 @@
     },
     "MUC-BKK": {
       "destination_name": "Bangkok",
-      "avg_price_eur": 572.94,
+      "avg_price_eur": 571.26,
       "min_price_eur": 540.0,
       "max_price_eur": 589.0,
-      "observations": 18,
-      "last_seen_utc": "2026-11-29T23:47:07.847824+00:00"
+      "observations": 19,
+      "last_seen_utc": "2026-11-30T19:59:38.506885+00:00"
     },
     "MUC-SHA": {
       "destination_name": "SHA",
-      "avg_price_eur": 591.86,
+      "avg_price_eur": 594.08,
       "min_price_eur": 589.0,
       "max_price_eur": 623.0,
-      "observations": 13,
-      "last_seen_utc": "2026-11-29T23:47:07.847830+00:00"
+      "observations": 14,
+      "last_seen_utc": "2026-11-30T19:59:38.506894+00:00"
     },
     "MUC-LAX": {
       "destination_name": "Los Angeles",
@@ -1018,11 +1018,11 @@
     },
     "FMM-LPA": {
       "destination_name": "Gran Canaria",
-      "avg_price_eur": 124.82,
+      "avg_price_eur": 121.72,
       "min_price_eur": 71.0,
       "max_price_eur": 249.0,
-      "observations": 65,
-      "last_seen_utc": "2026-11-29T23:47:07.847077+00:00"
+      "observations": 67,
+      "last_seen_utc": "2026-11-30T19:59:38.505736+00:00"
     },
     "MUC-ACE": {
       "destination_name": "Lanzarote",
@@ -1042,11 +1042,11 @@
     },
     "MUC-TIA": {
       "destination_name": "Tirana",
-      "avg_price_eur": 152.97,
+      "avg_price_eur": 152.4,
       "min_price_eur": 134.0,
       "max_price_eur": 174.0,
-      "observations": 55,
-      "last_seen_utc": "2026-11-29T23:47:07.847398+00:00"
+      "observations": 57,
+      "last_seen_utc": "2026-11-30T19:59:38.506187+00:00"
     },
     "FMM-PAR": {
       "destination_name": "PAR",
@@ -1074,11 +1074,11 @@
     },
     "MUC-MIR": {
       "destination_name": "MIR",
-      "avg_price_eur": 366.43,
+      "avg_price_eur": 364.63,
       "min_price_eur": 351.0,
       "max_price_eur": 454.0,
-      "observations": 7,
-      "last_seen_utc": "2026-11-29T23:47:07.847775+00:00"
+      "observations": 8,
+      "last_seen_utc": "2026-11-30T19:59:38.506800+00:00"
     },
     "FMM-NCE": {
       "destination_name": "Nizza",
@@ -1090,11 +1090,11 @@
     },
     "FMM-INI": {
       "destination_name": "Niš",
-      "avg_price_eur": 146.24,
+      "avg_price_eur": 150.62,
       "min_price_eur": 86.0,
       "max_price_eur": 225.0,
-      "observations": 17,
-      "last_seen_utc": "2026-11-29T23:47:07.847666+00:00"
+      "observations": 18,
+      "last_seen_utc": "2026-11-30T19:59:38.506657+00:00"
     },
     "MUC-NAP": {
       "destination_name": "Neapel",
@@ -1114,11 +1114,11 @@
     },
     "MUC-KRK": {
       "destination_name": "Krakau",
-      "avg_price_eur": 206.91,
+      "avg_price_eur": 202.83,
       "min_price_eur": 158.0,
       "max_price_eur": 226.0,
-      "observations": 11,
-      "last_seen_utc": "2026-11-29T23:47:07.847396+00:00"
+      "observations": 12,
+      "last_seen_utc": "2026-11-30T19:59:38.506183+00:00"
     },
     "FMM-MAD": {
       "destination_name": "Madrid",
@@ -1162,27 +1162,27 @@
     },
     "FMM-GHV": {
       "destination_name": "GHV",
-      "avg_price_eur": 55.15,
+      "avg_price_eur": 54.9,
       "min_price_eur": 50.0,
       "max_price_eur": 63.0,
-      "observations": 33,
-      "last_seen_utc": "2026-11-29T23:47:07.846782+00:00"
+      "observations": 34,
+      "last_seen_utc": "2026-11-30T19:59:38.505250+00:00"
     },
     "MUC-DUS": {
       "destination_name": "DUS",
-      "avg_price_eur": 168.85,
+      "avg_price_eur": 168.18,
       "min_price_eur": 155.0,
       "max_price_eur": 181.0,
-      "observations": 33,
-      "last_seen_utc": "2026-11-29T23:47:07.847430+00:00"
+      "observations": 35,
+      "last_seen_utc": "2026-11-30T19:59:38.506255+00:00"
     },
     "MUC-AMS": {
       "destination_name": "Amsterdam",
-      "avg_price_eur": 193.95,
+      "avg_price_eur": 194.38,
       "min_price_eur": 178.0,
       "max_price_eur": 203.0,
-      "observations": 74,
-      "last_seen_utc": "2026-11-29T23:47:07.847602+00:00"
+      "observations": 75,
+      "last_seen_utc": "2026-11-30T19:59:38.506529+00:00"
     },
     "MUC-PMF": {
       "destination_name": "PMF",
@@ -1218,11 +1218,11 @@
     },
     "MUC-BRI": {
       "destination_name": "Bari",
-      "avg_price_eur": 209.9,
+      "avg_price_eur": 209.82,
       "min_price_eur": 209.0,
       "max_price_eur": 211.0,
-      "observations": 10,
-      "last_seen_utc": "2026-11-29T23:47:07.847621+00:00"
+      "observations": 11,
+      "last_seen_utc": "2026-11-30T19:59:38.506574+00:00"
     },
     "MUC-BGW": {
       "destination_name": "BGW",
@@ -1274,11 +1274,11 @@
     },
     "MUC-SOF": {
       "destination_name": "Sofia",
-      "avg_price_eur": 150.54,
+      "avg_price_eur": 151.1,
       "min_price_eur": 139.0,
       "max_price_eur": 162.0,
-      "observations": 62,
-      "last_seen_utc": "2026-11-29T23:47:07.847401+00:00"
+      "observations": 64,
+      "last_seen_utc": "2026-11-30T19:59:38.506192+00:00"
     },
     "MUC-IZM": {
       "destination_name": "IZM",
@@ -1298,19 +1298,19 @@
     },
     "MUC-FRA": {
       "destination_name": "FRA",
-      "avg_price_eur": 172.48,
+      "avg_price_eur": 172.08,
       "min_price_eur": 164.0,
       "max_price_eur": 195.0,
-      "observations": 22,
-      "last_seen_utc": "2026-11-29T23:47:07.847419+00:00"
+      "observations": 23,
+      "last_seen_utc": "2026-11-30T19:59:38.506217+00:00"
     },
     "MUC-CPH": {
       "destination_name": "Kopenhagen",
-      "avg_price_eur": 157.73,
+      "avg_price_eur": 156.03,
       "min_price_eur": 119.0,
       "max_price_eur": 201.0,
-      "observations": 74,
-      "last_seen_utc": "2026-11-29T23:47:07.847198+00:00"
+      "observations": 75,
+      "last_seen_utc": "2026-11-30T19:59:38.505896+00:00"
     },
     "MUC-CTA": {
       "destination_name": "Catania (Sizilien)",
@@ -1346,35 +1346,35 @@
     },
     "MUC-HER": {
       "destination_name": "Heraklion (Kreta)",
-      "avg_price_eur": 204.0,
+      "avg_price_eur": 204.81,
       "min_price_eur": 178.0,
       "max_price_eur": 221.0,
-      "observations": 30,
-      "last_seen_utc": "2026-11-29T23:47:07.847655+00:00"
+      "observations": 31,
+      "last_seen_utc": "2026-11-30T19:59:38.506640+00:00"
     },
     "MUC-FMM": {
       "destination_name": "Memmingen",
-      "avg_price_eur": 246.0,
-      "min_price_eur": 246.0,
+      "avg_price_eur": 240.88,
+      "min_price_eur": 205.0,
       "max_price_eur": 246.0,
-      "observations": 7,
-      "last_seen_utc": "2026-11-03T22:58:42.906798+00:00"
+      "observations": 8,
+      "last_seen_utc": "2026-11-30T19:59:38.506545+00:00"
     },
     "MUC-BSZ": {
       "destination_name": "BSZ",
-      "avg_price_eur": 235.3,
+      "avg_price_eur": 233.9,
       "min_price_eur": 183.0,
       "max_price_eur": 416.0,
-      "observations": 30,
-      "last_seen_utc": "2026-11-29T23:47:07.847605+00:00"
+      "observations": 31,
+      "last_seen_utc": "2026-11-30T19:59:38.506551+00:00"
     },
     "MUC-AGA": {
       "destination_name": "Agadir",
-      "avg_price_eur": 172.13,
-      "min_price_eur": 125.0,
+      "avg_price_eur": 171.63,
+      "min_price_eur": 115.0,
       "max_price_eur": 273.0,
-      "observations": 30,
-      "last_seen_utc": "2026-11-29T23:47:07.847205+00:00"
+      "observations": 32,
+      "last_seen_utc": "2026-11-30T19:59:38.506605+00:00"
     },
     "MUC-GRX": {
       "destination_name": "GRX",
@@ -1394,11 +1394,11 @@
     },
     "MUC-GZP": {
       "destination_name": "GZP",
-      "avg_price_eur": 396.0,
-      "min_price_eur": 396.0,
+      "avg_price_eur": 392.12,
+      "min_price_eur": 365.0,
       "max_price_eur": 396.0,
-      "observations": 7,
-      "last_seen_utc": "2026-11-03T22:58:42.907082+00:00"
+      "observations": 8,
+      "last_seen_utc": "2026-11-30T19:59:38.506813+00:00"
     },
     "MUC-DJE": {
       "destination_name": "DJE",
@@ -1434,19 +1434,19 @@
     },
     "MUC-BOS": {
       "destination_name": "Boston",
-      "avg_price_eur": 468.38,
+      "avg_price_eur": 461.67,
       "min_price_eur": 408.0,
       "max_price_eur": 477.0,
-      "observations": 8,
-      "last_seen_utc": "2026-11-29T23:47:07.847794+00:00"
+      "observations": 9,
+      "last_seen_utc": "2026-11-30T19:59:38.506844+00:00"
     },
     "MUC-TAS": {
       "destination_name": "TAS",
-      "avg_price_eur": 485.09,
+      "avg_price_eur": 484.94,
       "min_price_eur": 475.0,
       "max_price_eur": 497.0,
-      "observations": 24,
-      "last_seen_utc": "2026-11-29T23:47:07.847818+00:00"
+      "observations": 25,
+      "last_seen_utc": "2026-11-30T19:59:38.506872+00:00"
     },
     "FMM-SHJ": {
       "destination_name": "SHJ",
@@ -1506,11 +1506,11 @@
     },
     "FMM-PMO": {
       "destination_name": "Palermo (Sizilien)",
-      "avg_price_eur": 175.67,
+      "avg_price_eur": 175.8,
       "min_price_eur": 165.0,
       "max_price_eur": 177.0,
-      "observations": 9,
-      "last_seen_utc": "2026-11-29T23:47:07.847497+00:00"
+      "observations": 10,
+      "last_seen_utc": "2026-11-30T19:59:38.506348+00:00"
     },
     "MUC-STO": {
       "destination_name": "STO",
@@ -1546,11 +1546,11 @@
     },
     "FMM-AHO": {
       "destination_name": "Alghero",
-      "avg_price_eur": 121.51,
+      "avg_price_eur": 121.32,
       "min_price_eur": 99.98,
       "max_price_eur": 152.98,
-      "observations": 67,
-      "last_seen_utc": "2026-11-29T23:47:07.846618+00:00"
+      "observations": 70,
+      "last_seen_utc": "2026-11-30T19:59:38.504963+00:00"
     },
     "FMM-PMF": {
       "destination_name": "PMF",
@@ -1594,11 +1594,11 @@
     },
     "MUC-SVQ": {
       "destination_name": "Sevilla",
-      "avg_price_eur": 181.8,
+      "avg_price_eur": 181.38,
       "min_price_eur": 173.0,
       "max_price_eur": 242.0,
-      "observations": 43,
-      "last_seen_utc": "2026-11-29T23:47:07.847470+00:00"
+      "observations": 44,
+      "last_seen_utc": "2026-11-30T19:59:38.506304+00:00"
     },
     "MUC-TLL": {
       "destination_name": "Tallinn",
@@ -1610,11 +1610,11 @@
     },
     "FMM-FAO": {
       "destination_name": "Faro",
-      "avg_price_eur": 199.23,
+      "avg_price_eur": 197.91,
       "min_price_eur": 186.0,
       "max_price_eur": 207.0,
-      "observations": 9,
-      "last_seen_utc": "2026-11-29T23:47:07.847526+00:00"
+      "observations": 10,
+      "last_seen_utc": "2026-11-30T19:59:38.506395+00:00"
     },
     "MUC-COV": {
       "destination_name": "COV",
@@ -1706,11 +1706,11 @@
     },
     "MUC-MNL": {
       "destination_name": "MNL",
-      "avg_price_eur": 634.18,
+      "avg_price_eur": 637.5,
       "min_price_eur": 583.0,
       "max_price_eur": 674.0,
-      "observations": 11,
-      "last_seen_utc": "2026-11-29T23:47:07.847840+00:00"
+      "observations": 12,
+      "last_seen_utc": "2026-11-30T19:59:38.506908+00:00"
     },
     "MUC-GRV": {
       "destination_name": "GRV",
@@ -1730,11 +1730,11 @@
     },
     "MUC-BIO": {
       "destination_name": "BIO",
-      "avg_price_eur": 167.0,
+      "avg_price_eur": 166.07,
       "min_price_eur": 157.0,
       "max_price_eur": 172.0,
-      "observations": 12,
-      "last_seen_utc": "2026-11-29T23:47:07.847382+00:00"
+      "observations": 14,
+      "last_seen_utc": "2026-11-30T19:59:38.506213+00:00"
     },
     "MUC-ASR": {
       "destination_name": "ASR",
@@ -1762,11 +1762,11 @@
     },
     "FMM-CDT": {
       "destination_name": "Castellon",
-      "avg_price_eur": 144.91,
-      "min_price_eur": 131.98,
+      "avg_price_eur": 144.52,
+      "min_price_eur": 128.98,
       "max_price_eur": 154.98,
-      "observations": 25,
-      "last_seen_utc": "2026-11-29T23:47:07.846669+00:00"
+      "observations": 27,
+      "last_seen_utc": "2026-11-30T19:59:38.505034+00:00"
     },
     "MUC-MCT": {
       "destination_name": "MCT",
@@ -1786,11 +1786,11 @@
     },
     "MUC-EAP": {
       "destination_name": "EAP",
-      "avg_price_eur": 208.2,
+      "avg_price_eur": 207.0,
       "min_price_eur": 201.0,
       "max_price_eur": 219.0,
-      "observations": 5,
-      "last_seen_utc": "2026-11-29T23:47:07.847596+00:00"
+      "observations": 6,
+      "last_seen_utc": "2026-11-30T19:59:38.506516+00:00"
     },
     "MUC-CGN": {
       "destination_name": "CGN",
@@ -1818,11 +1818,11 @@
     },
     "MUC-JED": {
       "destination_name": "JED",
-      "avg_price_eur": 458.18,
+      "avg_price_eur": 458.46,
       "min_price_eur": 452.0,
       "max_price_eur": 463.0,
-      "observations": 16,
-      "last_seen_utc": "2026-11-29T23:47:07.847810+00:00"
+      "observations": 17,
+      "last_seen_utc": "2026-11-30T19:59:38.506867+00:00"
     },
     "FMM-KTW": {
       "destination_name": "KTW",
@@ -1866,19 +1866,19 @@
     },
     "FMM-VLC": {
       "destination_name": "Valencia",
-      "avg_price_eur": 82.25,
+      "avg_price_eur": 81.0,
       "min_price_eur": 61.0,
       "max_price_eur": 129.0,
-      "observations": 16,
-      "last_seen_utc": "2026-11-29T23:47:07.846841+00:00"
+      "observations": 17,
+      "last_seen_utc": "2026-11-30T19:59:38.505343+00:00"
     },
     "FMM-ZAG": {
       "destination_name": "Zagreb",
       "avg_price_eur": 124.0,
       "min_price_eur": 124.0,
       "max_price_eur": 124.0,
-      "observations": 11,
-      "last_seen_utc": "2026-11-29T23:47:07.847192+00:00"
+      "observations": 12,
+      "last_seen_utc": "2026-11-30T19:59:38.505901+00:00"
     },
     "MUC-VCE": {
       "destination_name": "Venedig",
@@ -1890,11 +1890,11 @@
     },
     "MUC-GDN": {
       "destination_name": "Danzig",
-      "avg_price_eur": 174.11,
+      "avg_price_eur": 174.1,
       "min_price_eur": 174.0,
       "max_price_eur": 175.0,
-      "observations": 10,
-      "last_seen_utc": "2026-11-29T23:47:07.847476+00:00"
+      "observations": 11,
+      "last_seen_utc": "2026-11-30T19:59:38.506313+00:00"
     },
     "MUC-ZRH": {
       "destination_name": "Zürich",
@@ -1922,35 +1922,35 @@
     },
     "MUC-SGN": {
       "destination_name": "SGN",
-      "avg_price_eur": 599.57,
+      "avg_price_eur": 599.62,
       "min_price_eur": 598.0,
       "max_price_eur": 600.0,
-      "observations": 7,
-      "last_seen_utc": "2026-11-29T23:47:07.847827+00:00"
+      "observations": 8,
+      "last_seen_utc": "2026-11-30T19:59:38.506890+00:00"
     },
     "FMM-ATH": {
       "destination_name": "Athen",
-      "avg_price_eur": 104.83,
+      "avg_price_eur": 104.85,
       "min_price_eur": 104.0,
       "max_price_eur": 105.0,
-      "observations": 6,
-      "last_seen_utc": "2026-11-29T23:47:07.847022+00:00"
+      "observations": 7,
+      "last_seen_utc": "2026-11-30T19:59:38.505640+00:00"
     },
     "MUC-HAN": {
       "destination_name": "HAN",
       "avg_price_eur": 679.0,
       "min_price_eur": 679.0,
       "max_price_eur": 679.0,
-      "observations": 5,
-      "last_seen_utc": "2026-11-29T23:47:07.847843+00:00"
+      "observations": 6,
+      "last_seen_utc": "2026-11-30T19:59:38.506912+00:00"
     },
     "FMM-IAS": {
       "destination_name": "IAS",
       "avg_price_eur": 134.0,
       "min_price_eur": 134.0,
       "max_price_eur": 134.0,
-      "observations": 4,
-      "last_seen_utc": "2026-11-29T23:47:07.847247+00:00"
+      "observations": 5,
+      "last_seen_utc": "2026-11-30T19:59:38.505985+00:00"
     },
     "MUC-MRS": {
       "destination_name": "Marseille",
@@ -1965,16 +1965,16 @@
       "avg_price_eur": 681.0,
       "min_price_eur": 681.0,
       "max_price_eur": 681.0,
-      "observations": 4,
-      "last_seen_utc": "2026-11-29T23:47:07.847846+00:00"
+      "observations": 5,
+      "last_seen_utc": "2026-11-30T19:59:38.506917+00:00"
     },
     "MUC-MPL": {
       "destination_name": "MPL",
       "avg_price_eur": 249.0,
       "min_price_eur": 249.0,
       "max_price_eur": 249.0,
-      "observations": 3,
-      "last_seen_utc": "2026-11-29T23:47:07.847707+00:00"
+      "observations": 4,
+      "last_seen_utc": "2026-11-30T19:59:38.506696+00:00"
     },
     "MUC-BOG": {
       "destination_name": "BOG",
@@ -1994,43 +1994,59 @@
     },
     "FMM-FNC": {
       "destination_name": "Madeira (Funchal)",
-      "avg_price_eur": 150.5,
+      "avg_price_eur": 156.33,
       "min_price_eur": 150.0,
-      "max_price_eur": 151.0,
-      "observations": 2,
-      "last_seen_utc": "2026-11-29T23:47:07.847338+00:00"
+      "max_price_eur": 168.0,
+      "observations": 3,
+      "last_seen_utc": "2026-11-30T19:59:38.506246+00:00"
     },
     "MUC-STR": {
       "destination_name": "STR",
       "avg_price_eur": 171.0,
       "min_price_eur": 171.0,
       "max_price_eur": 171.0,
-      "observations": 2,
-      "last_seen_utc": "2026-11-29T23:47:07.847461+00:00"
+      "observations": 3,
+      "last_seen_utc": "2026-11-30T19:59:38.506295+00:00"
     },
     "MUC-OSA": {
       "destination_name": "OSA",
       "avg_price_eur": 660.0,
       "min_price_eur": 660.0,
       "max_price_eur": 660.0,
-      "observations": 2,
-      "last_seen_utc": "2026-11-29T23:47:07.847834+00:00"
+      "observations": 3,
+      "last_seen_utc": "2026-11-30T19:59:38.506899+00:00"
     },
     "MUC-CMB": {
       "destination_name": "CMB",
       "avg_price_eur": 665.0,
       "min_price_eur": 665.0,
       "max_price_eur": 665.0,
-      "observations": 2,
-      "last_seen_utc": "2026-11-29T23:47:07.847837+00:00"
+      "observations": 3,
+      "last_seen_utc": "2026-11-30T19:59:38.506903+00:00"
     },
     "FMM-CPH": {
       "destination_name": "Kopenhagen",
       "avg_price_eur": 113.0,
       "min_price_eur": 113.0,
       "max_price_eur": 113.0,
+      "observations": 2,
+      "last_seen_utc": "2026-11-30T19:59:38.505746+00:00"
+    },
+    "MUC-VAR": {
+      "destination_name": "Varna",
+      "avg_price_eur": 164.0,
+      "min_price_eur": 164.0,
+      "max_price_eur": 164.0,
       "observations": 1,
-      "last_seen_utc": "2026-11-29T23:47:07.847091+00:00"
+      "last_seen_utc": "2026-11-30T19:59:38.506222+00:00"
+    },
+    "MUC-BIQ": {
+      "destination_name": "BIQ",
+      "avg_price_eur": 337.0,
+      "min_price_eur": 337.0,
+      "max_price_eur": 337.0,
+      "observations": 1,
+      "last_seen_utc": "2026-11-30T19:59:38.506786+00:00"
     }
   },
   "notified_deals": {
@@ -2185,8 +2201,8 @@
       "destination_name": "Alicante"
     },
     "FMM-ROM:2027-01-22:2027-01-25": {
-      "price_eur": 51.0,
-      "notified_at_utc": "2026-11-23T19:01:45.931653+00:00",
+      "price_eur": 56.0,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
       "destination": "ROM",
       "destination_name": "ROM"
     },
@@ -2557,8 +2573,8 @@
       "destination_name": "Alicante"
     },
     "FMM-AGP:2027-01-08:2027-01-21": {
-      "price_eur": 41.98,
-      "notified_at_utc": "2026-11-20T00:22:39.273374+00:00",
+      "price_eur": 47.98,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
       "destination": "AGP",
       "destination_name": "Málaga"
     },
@@ -2671,8 +2687,8 @@
       "destination_name": "Málaga"
     },
     "FMM-ALC:2027-01-23:2027-01-30": {
-      "price_eur": 46.98,
-      "notified_at_utc": "2026-11-21T22:52:08.502136+00:00",
+      "price_eur": 42.98,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
       "destination": "ALC",
       "destination_name": "Alicante"
     },
@@ -2725,8 +2741,8 @@
       "destination_name": "Alicante"
     },
     "FMM-AGP:2026-12-04:2026-12-16": {
-      "price_eur": 49.97,
-      "notified_at_utc": "2026-11-22T23:20:46.873302+00:00",
+      "price_eur": 47.98,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
       "destination": "AGP",
       "destination_name": "Málaga"
     },
@@ -2737,8 +2753,8 @@
       "destination_name": "Porto"
     },
     "FMM-BBU:2027-02-08:2027-02-12": {
-      "price_eur": 50.73,
-      "notified_at_utc": "2026-11-22T23:20:46.873302+00:00",
+      "price_eur": 47.73,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
       "destination": "BBU",
       "destination_name": "Bukarest"
     },
@@ -3053,7 +3069,37 @@
       "notified_at_utc": "2026-11-29T23:47:08.890999+00:00",
       "destination": "DUB",
       "destination_name": "Dublin"
+    },
+    "MUC-ROM:2027-01-08:2027-01-14": {
+      "price_eur": 69.0,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
+      "destination": "ROM",
+      "destination_name": "ROM"
+    },
+    "FMM-ALC:2027-01-16:2027-01-30": {
+      "price_eur": 42.98,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
+      "destination": "ALC",
+      "destination_name": "Alicante"
+    },
+    "FMM-BBU:2027-02-19:2027-03-05": {
+      "price_eur": 43.58,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
+      "destination": "BBU",
+      "destination_name": "Bukarest"
+    },
+    "MUC-AGA:2026-12-03:2026-12-10": {
+      "price_eur": 115.0,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
+      "destination": "AGA",
+      "destination_name": "Agadir"
+    },
+    "MUC-LON:2026-12-04:2026-12-07": {
+      "price_eur": 109.0,
+      "notified_at_utc": "2026-11-30T19:59:39.350183+00:00",
+      "destination": "LON",
+      "destination_name": "LON"
     }
   },
-  "last_run_utc": "2026-11-29T23:47:08.891043+00:00"
+  "last_run_utc": "2026-11-30T19:59:39.350225+00:00"
 }
