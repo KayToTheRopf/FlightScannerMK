@@ -1,16 +1,10 @@
-name: "✈️ Automatische Flugpreis-Suche (2x täglich)"
+name: "✈️ Automatische Flugpreis-Suche (1x wöchentlich)"
 
 on:
-  push:
-    branches:
-      - main
   schedule:
-    # Läuft 2x täglich: um 07:00 UTC (08:00/09:00 DE-Zeit) und 18:00 UTC (19:00/20:00 DE-Zeit)
-    - cron: "0 7,18 * * *"
+    # Montag 07:00 UTC (08:00 MEZ / 09:00 MESZ)
+    - cron: "0 7 * * 1"
   workflow_dispatch: # Erlaubt jederzeit manuellen Start per Klick in GitHub
-  workflow_run:
-    workflows: ["🚫 Feedback & Blacklist Handler"]
-    types: [completed]
 
 permissions:
   contents: write
@@ -18,7 +12,6 @@ permissions:
 
 jobs:
   search-bargains:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -32,13 +25,12 @@ jobs:
           python-version: "3.11"
 
       - name: Abhängigkeiten installieren
-        run: pip install requests>=2.31.0 PyYAML>=6.0.1 fast-flights>=2.0 pytest>=8.0.0
+        run: pip install "requests>=2.31.0" "PyYAML>=6.0.1" "fast-flights>=2.0" "pytest>=8.0.0"
 
       - name: Flugschnäppchen ab MUC & FMM suchen
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           FLIGHT_DEALS_PAGE_URL: ${{ vars.FLIGHT_DEALS_PAGE_URL }}
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}

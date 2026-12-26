@@ -383,63 +383,8 @@ def trigger_test_discord(
     blacklist_path: Path = DEFAULT_BLACKLIST_PATH,
     deal_exclusions_path: Path = DEFAULT_DEAL_EXCLUSIONS_PATH,
 ) -> Tuple[bool, str]:
-    """
-    Merkt den nächsten Suchlauf garantiert für eine Discord-Testnachricht vor (`force_next_discord: true`)
-    und sendet – falls `DISCORD_WEBHOOK_URL` gesetzt ist – sofort eine Discord-Zusammenfassung der aktuellen Top-Deals.
-    """
-    if config_path.exists():
-        with config_path.open("r", encoding="utf-8") as f:
-            cfg = yaml.safe_load(f) or {}
-    else:
-        cfg = {}
-
-    cfg["force_next_discord"] = True
-    config_path.parent.mkdir(parents=True, exist_ok=True)
-    with config_path.open("w", encoding="utf-8") as f:
-        yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
-
-    webhook = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
-    if webhook:
-        try:
-            from src.active_deals import DEFAULT_ACTIVE_DEALS_PATH, load_active_deals
-            from src.deal_page import get_deals_page_url
-            from src.notifiers.discord import DiscordNotifier
-
-            bl = load_blacklist(blacklist_path)
-            ex_airports = {a.upper().strip() for a in bl.get("excluded_airports", [])}
-            ex_cities = {c.lower().strip() for c in bl.get("excluded_cities", [])}
-            ex_countries = {co.lower().strip() for co in bl.get("excluded_countries", [])}
-            ex_sigs = load_deal_exclusions(deal_exclusions_path)
-
-            active = [
-                d
-                for d in load_active_deals(DEFAULT_ACTIVE_DEALS_PATH)
-                if d.offer.deal_signature not in ex_sigs
-                and d.offer.destination.upper() not in ex_airports
-                and d.offer.destination_name.lower().strip() not in ex_cities
-                and d.offer.destination_country.lower().strip() not in ex_countries
-            ]
-            active.sort(key=lambda d: (-d.deal_score, d.offer.price_eur))
-            top_deals = active[:10]
-
-            page_url = (
-                get_deals_page_url(configured_url=os.getenv("FLIGHT_DEALS_PAGE_URL", ""))
-                or get_deals_page_url(repository="KayToTheRopf/FlightScannerMK")
-            )
-            if top_deals and DiscordNotifier(webhook_url=webhook).send_deal_summary(top_deals, page_url):
-                return (
-                    True,
-                    f"🔔 **Test-Discord mit {len(top_deals)} Top-Schnäppchen wurde sofort gesendet!** "
-                    f"(Zusätzlich ist `force_next_discord: true` für den nächsten Suchlauf aktiv.)",
-                )
-        except Exception as exc:
-            logger.debug("Sofortiger Discord-Testversand fehlgeschlagen: %s", exc)
-
-    return (
-        True,
-        "🔔 **Nächster Discord-Versand zum Testen aktiviert (`force_next_discord: true`)!** "
-        "Beim nächsten Suchlauf wird garantiert eine Discord-Benachrichtigung gesendet.",
-    )
+    """Legacy-Befehl: Discord ist dauerhaft deaktiviert."""
+    return False, "Discord-Benachrichtigungen sind deaktiviert."
 
 
 def parse_and_execute_feedback(
@@ -459,7 +404,7 @@ def parse_and_execute_feedback(
       - `watch:LIS:110` oder `watch:PMI:65:Palma de Mallorca` oder `/watch LIS 110 [Name=...]`
       - `unwatch:LIS` oder `/unwatch LIS`
       - `pause:7d`, `/pause 14d`, `/pause 2026-12-01`, `/resume`, `resume:now`
-      - `test-discord`, `discord:test`, `/test-discord`, `/discord`
+      - Alte Discord-Testbefehle melden nur die Deaktivierung.
     """
     messages: List[str] = []
     if not text:
@@ -627,14 +572,6 @@ def notify_feedback_result(messages: List[str], issue_number: Optional[int] = No
         return
     summary = "✅ **Feedback verarbeitet:**\n" + "\n".join(f"- {m}" for m in messages)
     print(summary)
-
-    # Optional an Discord melden
-    webhook = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
-    if webhook:
-        try:
-            requests.post(webhook, json={"content": summary}, timeout=10)
-        except Exception as exc:
-            logger.debug("Discord Feedback-Bestätigung fehlgeschlagen: %s", exc)
 
     # Optional auf GitHub Issue antworten & bei 1-Klick-Exclude-Issue automatisch schließen
     token = os.getenv("GITHUB_TOKEN", "").strip()

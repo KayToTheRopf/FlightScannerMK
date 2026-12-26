@@ -30,7 +30,6 @@ from src.handle_feedback import (
     remove_exclusion,
     remove_wishlist,
     set_radar_pause,
-    trigger_test_discord,
 )
 from src.models import EvaluatedDeal
 from src.run_search import DEFAULT_HISTORY_PATH, load_config
@@ -278,21 +277,7 @@ class FlightRadarRequestHandler(BaseHTTPRequestHandler):
             return
 
         if parsed.path == "/api/test-discord":
-            changed, message = trigger_test_discord(
-                config_path=DEFAULT_CONFIG_PATH,
-                blacklist_path=DEFAULT_BLACKLIST_PATH,
-                deal_exclusions_path=DEFAULT_DEAL_EXCLUSIONS_PATH,
-            )
-            if changed:
-                refresh_static_deals_page()
-            self._send_json(
-                200 if changed else 400,
-                {
-                    "changed": changed,
-                    "message": message,
-                    "has_webhook": bool(os.getenv("DISCORD_WEBHOOK_URL", "").strip()),
-                },
-            )
+            self._send_json(410, {"changed": False, "message": "Discord-Benachrichtigungen sind deaktiviert.", "has_webhook": False})
             return
 
         self._send_json(404, {"error": "Not found"})

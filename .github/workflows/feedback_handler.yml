@@ -62,7 +62,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           CLOSE_ISSUE_AFTER_FEEDBACK: ${{ github.event_name == 'issues' && 'true' || 'false' }}
           FEEDBACK_TEXT: ${{ github.event_name == 'issues' && github.event.issue.title || github.event.comment.body }}

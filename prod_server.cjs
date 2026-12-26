@@ -1,5 +1,4 @@
 const http = require("http");
-const https = require("https");
 const fs = require("fs");
 const path = require("path");
 
@@ -548,88 +547,6 @@ function removeWishlist(code) {
   return { changed: true, message: `Wunschziel ${cleaned} wurde entfernt.` };
 }
 
-function triggerTestDiscord(callback) {
-  try {
-    let text = fs.existsSync(SEARCH_CONFIG_PATH) ? fs.readFileSync(SEARCH_CONFIG_PATH, "utf8") : "";
-    if (text.trim().startsWith("{")) {
-      const parsed = JSON.parse(text);
-      parsed.force_next_discord = true;
-      fs.writeFileSync(SEARCH_CONFIG_PATH, JSON.stringify(parsed, null, 2), "utf8");
-    } else {
-      if (/^\s*force_next_discord\s*:/m.test(text)) {
-        text = text.replace(/^\s*force_next_discord\s*:.*$/m, "force_next_discord: true");
-      } else {
-        text = "force_next_discord: true\n" + text;
-      }
-      fs.writeFileSync(SEARCH_CONFIG_PATH, text, "utf8");
-    }
-  } catch {
-    return callback({
-      changed: false,
-      has_webhook: false,
-      message: "Konfiguration konnte nicht gespeichert werden.",
-    });
-  }
-
-  const webhook = String(process.env.DISCORD_WEBHOOK_URL || "").trim();
-  if (!webhook) {
-    return callback({
-      changed: true,
-      has_webhook: false,
-      message:
-        "🔔 Nächster Discord-Versand zum Testen aktiviert (force_next_discord: true)! Beim nächsten Suchlauf wird garantiert eine Discord-Benachrichtigung gesendet.",
-    });
-  }
-
-  try {
-    const deals = getFilteredDeals().slice(0, 10);
-    const slug = process.env.GITHUB_REPOSITORY || "KayToTheRopf/FlightScannerMK";
-    const [owner, repo] = slug.split("/");
-    const pageUrl = process.env.FLIGHT_DEALS_PAGE_URL || `https://${owner}.github.io/${repo}/`;
-    const bestPrice = deals.length > 0 ? Math.min(...deals.map((d) => Number(d.offer?.price_eur || 0))) : 0;
-    const content = `✈️ **${deals.length} neue Flug-Schnäppchen ab München / Memmingen!**\nGünstigster Preis ab **${bestPrice.toFixed(0)} €** Hin & Zurück.\n👉 **[Alle Angebote auf der Deal-Seite ansehen](${pageUrl})**`;
-
-    const payload = Buffer.from(JSON.stringify({ username: "✈️ Flug-Schnäppchen-Radar", content }), "utf8");
-    const parsedWebhook = new URL(webhook);
-    const req = https.request(
-      {
-        hostname: parsedWebhook.hostname,
-        path: parsedWebhook.pathname + parsedWebhook.search,
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Content-Length": payload.length,
-        },
-      },
-      (resp) => {
-        resp.on("data", () => {});
-        resp.on("end", () => {
-          callback({
-            changed: true,
-            has_webhook: true,
-            message: `🔔 Test-Discord mit ${deals.length} Top-Schnäppchen wurde sofort gesendet! (Zusätzlich ist force_next_discord: true aktiv.)`,
-          });
-        });
-      }
-    );
-    req.on("error", () => {
-      callback({
-        changed: true,
-        has_webhook: false,
-        message: "🔔 Nächster Discord-Versand zum Testen aktiviert (force_next_discord: true)!",
-      });
-    });
-    req.write(payload);
-    req.end();
-  } catch {
-    callback({
-      changed: true,
-      has_webhook: false,
-      message: "🔔 Nächster Discord-Versand zum Testen aktiviert (force_next_discord: true)!",
-    });
-  }
-}
-
 function getFilteredDeals() {
   const raw = loadJson(ACTIVE_DEALS_PATH, { deals: [] });
   const deals = Array.isArray(raw.deals) ? raw.deals : [];
@@ -794,17 +711,11 @@ function renderDealsPage(deals, pausedUntil) {
   const url14d = escapeHtml(buildPauseIssueUrl("14d"));
   const url30d = escapeHtml(buildPauseIssueUrl("30d"));
   const urlResume = escapeHtml(buildPauseIssueUrl("off"));
-  const urlTestDiscord = escapeHtml(
-    buildFeedbackIssueUrl(
-      "test-discord",
-      "Bitte sofort eine Test-Discord-Nachricht mit den aktuellen Top-Schnäppchen senden (`/test-discord`).\n\n*(Einfach auf 'Submit new issue' klicken.)*"
-    )
-  );
   const slugEscaped = escapeHtml(getRepoSlug());
 
   const statusBadge = pausedUntil
     ? `<span class="status-pill status-paused">⏸ Pausiert bis einschl. ${escapeHtml(pausedUntil)}</span>`
-    : '<span class="status-pill status-active">🟢 Radar aktiv (2x täglich)</span>';
+    : '<span class="status-pill status-active">🟢 Radar aktiv (1x wöchentlich)</span>';
   const pauseNotice = pausedUntil
     ? `<p class="pause-note">Automatische Suchläufe und Benachrichtigungen sind bis einschließlich <strong>${escapeHtml(pausedUntil)}</strong> ausgesetzt.</p>`
     : '<p class="pause-note">Du kannst die automatische Flugsuche und Benachrichtigungen für einen Zeitraum pausieren:</p>';
@@ -976,7 +887,6 @@ function renderDealsPage(deals, pausedUntil) {
     .button-sm { padding: .45rem .75rem; font-size: .85rem; }
     .button-book { background: #1769aa; } .button-exclude { background: #b42318; }
     .button-pause { background: #475467; } .button-resume { background: #15803d; }
-    .button-discord { background: #5865F2; }
     .button-disabled { background: #697586; cursor: default; }
     .empty { padding: 2rem; background: white; border-radius: 12px; text-align: center; }
     footer { max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #586579; font-size: .85rem; }
@@ -1009,7 +919,6 @@ function renderDealsPage(deals, pausedUntil) {
           <input type="date" id="pause-until-date" class="pause-date-input" value="${escapeHtml(pausedUntil || "")}" aria-label="Pausieren bis Datum">
           <button type="button" class="button button-sm button-pause" onclick="setRadarPauseFromDate()">Bis Datum pausieren</button>
         </span>
-        <a class="button button-sm button-discord" href="${urlTestDiscord}" onclick="return sendTestDiscord(this.href)">🔔 Test-Discord senden</a>
       </div>
       <div id="pause-feedback" class="pause-feedback"></div>
     </section>
@@ -1248,37 +1157,6 @@ function renderDealsPage(deals, pausedUntil) {
       });
       return false;
     }
-    function sendTestDiscord(fallbackUrl) {
-      const fb = document.getElementById("pause-feedback");
-      if (fb) {
-        fb.style.display = "block";
-        fb.textContent = "Sende / aktiviere Test-Discord...";
-      }
-      fetch("/api/test-discord", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({})
-      })
-      .then(function(res) {
-        if (!res.ok) throw new Error("Static hosting fallback");
-        return res.json();
-      })
-      .then(function(data) {
-        if (fb) {
-          fb.style.display = "block";
-          fb.textContent = data.message || "Test-Discord wurde vorgemerkt!";
-        }
-        if (!data.has_webhook && fallbackUrl) {
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }
-      })
-      .catch(function() {
-        if (fallbackUrl) {
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }
-      });
-      return false;
-    }
   </script>
 </body>
 </html>`;
@@ -1370,11 +1248,7 @@ const server = http.createServer((req, res) => {
       }
 
       if (pathname === "/api/test-discord") {
-        triggerTestDiscord((result) => {
-          if (result.changed) refreshStaticDealsPage();
-          sendJson(res, result.changed ? 200 : 400, result);
-        });
-        return;
+        return sendJson(res, 410, { changed: false, has_webhook: false, message: "Discord-Benachrichtigungen sind deaktiviert." });
       }
 
       return sendJson(res, 404, { error: "Not found" });

@@ -19,10 +19,9 @@ from src.active_deals import (
     save_active_deals,
 )
 from src.analyzer import DealAnalyzer
-from src.deal_page import get_deals_page_url, write_deals_page
+from src.deal_page import write_deals_page
 from src.handle_feedback import get_pause_until, load_blacklist
 from src.models import EvaluatedDeal, FlightOffer
-from src.notifiers.discord import DiscordNotifier
 from src.notifiers.email_smtp import EmailSmtpNotifier
 from src.notifiers.github_issue import GitHubIssueNotifier
 from src.providers.google_flights import GoogleFlightsProvider
@@ -99,19 +98,11 @@ def dispatch_notifications(config: dict, deals: List[EvaluatedDeal], dry_run: bo
     print("=" * 85 + "\n")
 
     if dry_run:
-        logging.info("Dry-Run aktiv: Überspringe externe Benachrichtigungen (Discord/GitHub/Mail).")
+        logging.info("Dry-Run aktiv: Überspringe externe Benachrichtigungen (GitHub/Mail).")
         return 0
 
     notif_cfg = config.get("notifications", {})
     sent_channels = 0
-
-    if notif_cfg.get("discord", {}).get("enabled", True):
-        page_url = (
-            get_deals_page_url(configured_url=os.getenv("FLIGHT_DEALS_PAGE_URL", ""))
-            or get_deals_page_url(repository="KayToTheRopf/FlightScannerMK")
-        )
-        if DiscordNotifier().send_deal_summary(deals, page_url):
-            sent_channels += 1
 
     if notif_cfg.get("github_issue", {}).get("enabled", True):
         label = notif_cfg.get("github_issue", {}).get("issue_label", "flight-deal")
@@ -135,7 +126,7 @@ def main(argv: List[str] | None = None) -> int:
     parser.add_argument("--deals-page", type=Path, default=DEFAULT_DEALS_PAGE_PATH, help="Pfad zur HTML-Deal-Seite")
     parser.add_argument("--dry-run", action="store_true", help="Führt Suche & Bewertung aus, sendet aber keine Nachrichten")
     parser.add_argument("--force", action="store_true", help="Führt Suche auch dann aus, wenn der Radar aktuell pausiert ist")
-    parser.add_argument("--force-notify", action="store_true", help="Erzwingt Discord-Benachrichtigung auch bei Cooldown")
+    parser.add_argument("--force-notify", action="store_true", help="Erzwingt konfigurierte GitHub-/E-Mail-Benachrichtigungen auch bei Cooldown")
     parser.add_argument("--verbose", action="store_true", help="Detailliertes Debug-Logging aktivieren")
     args = parser.parse_args(argv)
 
@@ -145,10 +136,8 @@ def main(argv: List[str] | None = None) -> int:
     )
 
     config = load_config(args.config)
-    force_next_discord = bool(config.get("force_next_discord", False))
     force_notify = (
         args.force_notify
-        or force_next_discord
         or os.getenv("GITHUB_EVENT_NAME", "").strip() == "workflow_dispatch"
     )
 
@@ -213,7 +202,7 @@ def main(argv: List[str] | None = None) -> int:
         fallback_pool = deals if deals else active_deals
         notification_deals = analyzer._limit_deals(fallback_pool)
         logging.info(
-            "🔔 Test-/Force-Modus aktiv: %d Top-Schnäppchen trotz Cooldown für Discord ausgewählt.",
+            "🔔 Test-/Force-Modus aktiv: %d Top-Schnäppchen trotz Cooldown für konfigurierte Benachrichtigungen ausgewählt.",
             len(notification_deals),
         )
 
@@ -233,15 +222,6 @@ def main(argv: List[str] | None = None) -> int:
     sent_channels = dispatch_notifications(config, notification_deals, dry_run=args.dry_run)
     if notification_deals and sent_channels > 0:
         analyzer.mark_deals_notified(notification_deals)
-
-    if force_next_discord and not args.dry_run:
-        config["force_next_discord"] = False
-        try:
-            with args.config.open("w", encoding="utf-8") as f:
-                yaml.safe_dump(config, f, allow_unicode=True, sort_keys=False)
-            logging.info("Flag 'force_next_discord' in %s nach Testlauf wieder auf false zurückgesetzt.", args.config)
-        except Exception as exc:
-            logging.warning("Konnte 'force_next_discord' nicht zurücksetzen: %s", exc)
 
     analyzer.save_history()
     return 0

@@ -6,7 +6,7 @@ Statt 3 einzelner MCPs pro API stellt dieser EINE Server alle 3 Flug-Provider
 (Ryanair, Travelpayouts, Google Flights) sowie die Blacklist- und Wunschlisten-Steuerung
 als komfortable Chat-Tools bereit.
 
-Für den automatischen 2x-täglich-Lauf in GitHub Actions wird dieser Server NICHT benötigt
+Für den automatischen wöchentlichen Lauf in GitHub Actions wird dieser Server NICHT benötigt
 (dort läuft direkt `python -m src.run_search`).
 """
 

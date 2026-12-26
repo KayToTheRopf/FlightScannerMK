@@ -39,7 +39,7 @@ DEFAULT_FLIGHT_CONFIG: Dict[str, Any] = {
         "google_flights": {"enabled": True, "sample_dates_per_wishlist": 3},
     },
     "notifications": {
-        "discord": {"enabled": True},
+        "discord": {"enabled": False},
         "github_issue": {"enabled": True, "issue_label": "flight-deal"},
         "email": {"enabled": False},
     },
@@ -155,10 +155,6 @@ class _FallbackYamlModule:
         m_pause = re.search(r'^\s*pause_until\s*:\s*["\']?([^"\'\n#]*)["\']?', raw_str, flags=re.MULTILINE)
         if m_pause:
             cfg["pause_until"] = m_pause.group(1).strip()
-
-        m_force = re.search(r'^\s*force_next_discord\s*:\s*(true|false)', raw_str, flags=re.MULTILINE | re.IGNORECASE)
-        if m_force:
-            cfg["force_next_discord"] = m_force.group(1).strip().lower() == "true"
 
         # Parse wishlist_destinations block if present
         m_wish_sec = re.search(

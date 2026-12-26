@@ -1,5 +1,4 @@
 pause_until: '2026-11-17'
-force_next_discord: false
 departure_airports:
 - code: FMM
   name: Memmingen
@@ -58,7 +57,7 @@ providers:
     sample_dates_per_wishlist: 3
 notifications:
   discord:
-    enabled: true
+    enabled: false
   github_issue:
     enabled: true
     issue_label: flight-deal

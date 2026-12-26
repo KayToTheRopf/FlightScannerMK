@@ -189,14 +189,6 @@ def render_deals_page(
     url_14d = html.escape(_build_pause_issue_url("14d", repo_slug), quote=True)
     url_30d = html.escape(_build_pause_issue_url("30d", repo_slug), quote=True)
     url_resume = html.escape(_build_pause_issue_url("off", repo_slug), quote=True)
-    url_test_discord = html.escape(
-        _build_feedback_issue_url(
-            "test-discord",
-            "Bitte sofort eine Test-Discord-Nachricht mit den aktuellen Top-Schnäppchen senden (`/test-discord`).\n\n*(Einfach auf 'Submit new issue' klicken.)*",
-            repo_slug,
-        ),
-        quote=True,
-    )
     slug_escaped = html.escape(_get_repo_slug(repo_slug), quote=True)
 
     if paused_until:
@@ -210,7 +202,7 @@ def render_deals_page(
             f'onclick="return setRadarPause(\'off\', this.href)">▶ Radar jetzt fortsetzen</a>'
         )
     else:
-        status_badge = '<span class="status-pill status-active">🟢 Radar aktiv (2x täglich)</span>'
+        status_badge = '<span class="status-pill status-active">🟢 Radar aktiv (1x wöchentlich)</span>'
         pause_notice = '<p class="pause-note">Du kannst die automatische Flugsuche und Benachrichtigungen für einen Zeitraum pausieren:</p>'
         resume_btn = ""
 
@@ -436,7 +428,6 @@ def render_deals_page(
     .button-sm {{ padding: .45rem .75rem; font-size: .85rem; }}
     .button-book {{ background: #1769aa; }} .button-exclude {{ background: #b42318; }}
     .button-pause {{ background: #475467; }} .button-resume {{ background: #15803d; }}
-    .button-discord {{ background: #5865F2; }}
     .button-disabled {{ background: #697586; cursor: default; }}
     .empty {{ padding: 2rem; background: white; border-radius: 12px; text-align: center; }}
     footer {{ max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #586579; font-size: .85rem; }}
@@ -469,7 +460,6 @@ def render_deals_page(
           <input type="date" id="pause-until-date" class="pause-date-input" value="{html.escape(paused_until or '')}" aria-label="Pausieren bis Datum">
           <button type="button" class="button button-sm button-pause" onclick="setRadarPauseFromDate()">Bis Datum pausieren</button>
         </span>
-        <a class="button button-sm button-discord" href="{url_test_discord}" onclick="return sendTestDiscord(this.href)">🔔 Test-Discord senden</a>
       </div>
       <div id="pause-feedback" class="pause-feedback"></div>
     </section>
@@ -700,37 +690,6 @@ def render_deals_page(
       }})
       .then(function() {{
         window.location.reload();
-      }})
-      .catch(function() {{
-        if (fallbackUrl) {{
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }}
-      }});
-      return false;
-    }}
-    function sendTestDiscord(fallbackUrl) {{
-      const fb = document.getElementById("pause-feedback");
-      if (fb) {{
-        fb.style.display = "block";
-        fb.textContent = "Sende / aktiviere Test-Discord...";
-      }}
-      fetch("/api/test-discord", {{
-        method: "POST",
-        headers: {{ "Content-Type": "application/json" }},
-        body: JSON.stringify({{}})
-      }})
-      .then(function(res) {{
-        if (!res.ok) throw new Error("Static hosting fallback");
-        return res.json();
-      }})
-      .then(function(data) {{
-        if (fb) {{
-          fb.style.display = "block";
-          fb.textContent = data.message || "Test-Discord wurde vorgemerkt!";
-        }}
-        if (!data.has_webhook && fallbackUrl) {{
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }}
       }})
       .catch(function() {{
         if (fallbackUrl) {{

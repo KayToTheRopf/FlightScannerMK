@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
-from types import SimpleNamespace
 
 from src.deal_page import get_deals_page_url, render_deals_page, write_deals_page
 from src.models import EvaluatedDeal, FlightOffer
@@ -70,48 +69,33 @@ def test_write_deals_page_creates_parent_directory(tmp_path: Path) -> None:
     assert "1 Schnäppchen gefunden" in destination.read_text(encoding="utf-8")
 
 
-def test_discord_deal_summary_sends_one_message(monkeypatch) -> None:
-    calls = []
+def test_discord_notifier_is_disabled_even_with_webhook(monkeypatch) -> None:
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://example.test/webhook")
 
-    def post(url, *, json, timeout):
-        calls.append((url, json, timeout))
-        return SimpleNamespace(status_code=204)
+    def unexpected_request(*args, **kwargs):
+        raise AssertionError("No Discord request may be sent")
 
-    monkeypatch.setattr("src.notifiers.discord.requests.post", post)
-    notifier = DiscordNotifier(webhook_url="https://discord.com/api/webhooks/test")
-
-    assert notifier.send_deal_summary([_deal(), _deal()], "https://owner.github.io/repo/")
-    assert len(calls) == 1
-    assert calls[0][1]["content"].count("gefunden!") == 1
-    assert calls[0][1]["content"].endswith("(https://owner.github.io/repo/)")
-    assert "embeds" not in calls[0][1]
+    monkeypatch.setattr("requests.sessions.Session.request", unexpected_request)
+    notifier = DiscordNotifier(webhook_url="https://example.test/webhook")
+    assert not notifier.send_deals([_deal()])
+    assert not notifier.send_deal_summary([_deal()], "https://owner.github.io/repo/")
 
 
-def test_discord_deal_summary_rejects_invalid_page_url(monkeypatch) -> None:
-    def unexpected_post(*args, **kwargs):
-        raise AssertionError("Discord must not receive a request for an invalid page URL")
-
-    monkeypatch.setattr("src.notifiers.discord.requests.post", unexpected_post)
-    notifier = DiscordNotifier(webhook_url="https://discord.com/api/webhooks/test")
-
-    assert not notifier.send_deal_summary([_deal()], "https://")
-
-
-def test_dispatch_notifications_uses_configured_deal_page_url(monkeypatch) -> None:
+def test_dispatch_ignores_legacy_discord_config_but_preserves_github(monkeypatch) -> None:
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://example.test/webhook")
     sent = []
-    monkeypatch.setenv("FLIGHT_DEALS_PAGE_URL", "https://example.com/deals")
-    monkeypatch.setattr(
-        "src.run_search.DiscordNotifier.send_deal_summary",
-        lambda self, deals, page_url: sent.append(page_url) or True,
-    )
-
+    monkeypatch.setattr("src.run_search.GitHubIssueNotifier.send_deals",
+                        lambda self, deals: sent.extend(deals) or True)
+    def unexpected_request(*args, **kwargs):
+        raise AssertionError("No Discord request may be sent")
+    monkeypatch.setattr("requests.sessions.Session.request", unexpected_request)
     sent_channels = dispatch_notifications(
-        {"notifications": {"github_issue": {"enabled": False}, "email": {"enabled": False}}},
+        {"notifications": {"discord": {"enabled": True}, "github_issue": {"enabled": True}, "email": {"enabled": False}}},
         [_deal()],
     )
-
     assert sent_channels == 1
-    assert sent == ["https://example.com/deals/"]
+    assert len(sent) == 1
+    assert dispatch_notifications({"notifications": {"discord": {"enabled": True}, "github_issue": {"enabled": False}, "email": {"enabled": False}}}, [_deal()]) == 0
 
 
 def test_render_deals_page_displays_exclusions_and_wishlist() -> None:
@@ -149,7 +133,8 @@ def test_render_deals_page_displays_exclusions_and_wishlist() -> None:
     assert 'id="wishlist-name-input"' in page
     assert "saveWishlistFromInput()" in page
     assert "Memmingen (FMM) · Explore ≤ 55 €" in page
-    assert "Test-Discord senden" in page
-    assert "sendTestDiscord(this.href)" in page
+    assert "Test-Discord senden" not in page
+    assert "sendTestDiscord(this.href)" not in page
+    assert "Radar aktiv (1x wöchentlich)" in render_deals_page([_deal()])
 
 

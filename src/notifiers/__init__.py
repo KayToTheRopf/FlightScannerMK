@@ -1,1 +1,1 @@
-"""Notification channels (Discord, GitHub Issues, Email SMTP)."""
+"""Notification channels (GitHub Issues, Email SMTP; Discord disabled)."""

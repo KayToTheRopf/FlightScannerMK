@@ -2,14 +2,12 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from types import SimpleNamespace
 
 from src.compat import yaml_mod as yaml
 
 from src.analyzer import DealAnalyzer, build_exclude_issue_url
-from src.handle_feedback import parse_and_execute_feedback
+from src.handle_feedback import notify_feedback_result, parse_and_execute_feedback
 from src.models import EvaluatedDeal, FlightOffer
-from src.notifiers.discord import DiscordNotifier, MAX_EMBED_TEXT_PER_MESSAGE
 from src.notifiers.github_issue import GitHubIssueNotifier
 
 
@@ -229,11 +227,14 @@ def test_feedback_handler_pause_and_resume(tmp_path: Path) -> None:
     assert len(msgs) == 1
     assert get_pause_until(cfg_path, today=ref_today) is None
 
-    # 4) Test-Discord anfordern per "test-discord" / "/test-discord"
-    msgs_discord = parse_and_execute_feedback("test-discord", blacklist_path=bl_path, config_path=cfg_path, today=ref_today)
-    assert len(msgs_discord) == 1
-    cfg_after_discord = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))
-    assert cfg_after_discord.get("force_next_discord") is True
+    # Alte Testbefehle müssen wirkungslos bleiben.
+    original = cfg_path.read_text(encoding="utf-8")
+    for command in ("test-discord", "/test-discord", "/discord"):
+        msgs_discord = parse_and_execute_feedback(command, blacklist_path=bl_path, config_path=cfg_path, today=ref_today)
+        assert len(msgs_discord) == 1
+        assert "deaktiviert" in msgs_discord[0]
+    assert cfg_path.read_text(encoding="utf-8") == original
+    assert not yaml.safe_load(original).get("force_next_discord")
 
 
 def test_github_markdown_report_contains_exclude_link() -> None:
@@ -268,48 +269,25 @@ def test_github_markdown_report_contains_exclude_link() -> None:
     assert "exclude%3APMI" in md
 
 
-def test_discord_splits_embeds_to_respect_message_size_limit(monkeypatch) -> None:
-    deals = []
-    for index in range(10):
-        offer = FlightOffer(
-            origin="FMM",
-            origin_name="Memmingen",
-            destination=f"AAA{index}",
-            destination_name=f"Destination {index}",
-            destination_country="X" * 900,
-            outbound_date="2026-11-10",
-            inbound_date="2026-11-17",
-            price_eur=39.99,
-            airline="Ryanair",
-            provider="ryanair",
-            booking_url="https://example.test/flight",
-        )
-        deals.append(
-            EvaluatedDeal(
-                offer=offer,
-                threshold_eur=65.0,
-                historical_avg_eur=None,
-                discount_vs_avg_percent=None,
-                discount_vs_threshold_percent=38.5,
-                deal_score=43.5,
-                reason="38% unter Preisgrenze",
-            )
-        )
+def test_feedback_does_not_send_discord(monkeypatch) -> None:
+    monkeypatch.setenv("DISCORD_WEBHOOK_URL", "https://example.test/webhook")
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    monkeypatch.delenv("GITHUB_REPOSITORY", raising=False)
 
-    sent_payloads = []
+    def unexpected_post(*args, **kwargs):
+        raise AssertionError("Feedback must not send a Discord notification")
 
-    def post(_url, *, json, timeout):
-        sent_payloads.append(json)
-        return SimpleNamespace(status_code=204)
+    monkeypatch.setattr("src.handle_feedback.requests.post", unexpected_post)
+    notify_feedback_result(["Feedback verarbeitet"])
 
-    monkeypatch.setattr("src.notifiers.discord.requests.post", post)
 
-    assert DiscordNotifier("https://example.test/webhook").send_deals(deals)
-    assert len(sent_payloads) > 1
-    sent_embeds = []
-    for payload in sent_payloads:
-        embeds = payload["embeds"]
-        assert len(embeds) <= 10
-        assert sum(len(embed["title"]) + len(embed["description"]) for embed in embeds) <= MAX_EMBED_TEXT_PER_MESSAGE
-        sent_embeds.extend(embeds)
-    assert len(sent_embeds) == len(deals)
+def test_weekly_workflow_only_has_schedule_and_manual_dispatch() -> None:
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.safe_load((root / ".github/workflows/flight_search.yml").read_text(encoding="utf-8"))
+    events = workflow.get("on", workflow.get(True))
+    assert set(events) == {"schedule", "workflow_dispatch"}
+    assert events["schedule"] == [{"cron": "0 7 * * 1"}]
+    config = yaml.safe_load((root / "config/search_config.yaml").read_text(encoding="utf-8"))
+    assert config["notifications"]["discord"]["enabled"] is False
+    assert "DISCORD_WEBHOOK_URL" not in (root / ".github/workflows/flight_search.yml").read_text(encoding="utf-8")
+    assert "DISCORD_WEBHOOK_URL" not in (root / ".github/workflows/feedback_handler.yml").read_text(encoding="utf-8")

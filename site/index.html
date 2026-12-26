@@ -61,7 +61,6 @@
     .button-sm { padding: .45rem .75rem; font-size: .85rem; }
     .button-book { background: #1769aa; } .button-exclude { background: #b42318; }
     .button-pause { background: #475467; } .button-resume { background: #15803d; }
-    .button-discord { background: #5865F2; }
     .button-disabled { background: #697586; cursor: default; }
     .empty { padding: 2rem; background: white; border-radius: 12px; text-align: center; }
     footer { max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #586579; font-size: .85rem; }
@@ -81,7 +80,7 @@
     <section class="pause-panel" aria-label="Radar-Steuerung">
       <div class="pause-header">
         <p class="pause-title">⏱ Radar-Status &amp; Pause-Steuerung</p>
-        <span class="status-pill status-active">🟢 Radar aktiv (2x täglich)</span>
+        <span class="status-pill status-active">🟢 Radar aktiv (1x wöchentlich)</span>
       </div>
       <p class="pause-note">Du kannst die automatische Flugsuche und Benachrichtigungen für einen Zeitraum pausieren:</p>
       <div class="pause-controls">
@@ -94,7 +93,6 @@
           <input type="date" id="pause-until-date" class="pause-date-input" value="" aria-label="Pausieren bis Datum">
           <button type="button" class="button button-sm button-pause" onclick="setRadarPauseFromDate()">Bis Datum pausieren</button>
         </span>
-        <a class="button button-sm button-discord" href="https://github.com/KayToTheRopf/FlightScannerMK/issues/new?title=test-discord&amp;labels=feedback-exclude&amp;body=Bitte%20sofort%20eine%20Test-Discord-Nachricht%20mit%20den%20aktuellen%20Top-Schn%C3%A4ppchen%20senden%20%28%60/test-discord%60%29.%0A%0A%2A%28Einfach%20auf%20%27Submit%20new%20issue%27%20klicken.%29%2A" onclick="return sendTestDiscord(this.href)">🔔 Test-Discord senden</a>
       </div>
       <div id="pause-feedback" class="pause-feedback"></div>
     </section>
@@ -2186,37 +2184,6 @@
       })
       .then(function() {
         window.location.reload();
-      })
-      .catch(function() {
-        if (fallbackUrl) {
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }
-      });
-      return false;
-    }
-    function sendTestDiscord(fallbackUrl) {
-      const fb = document.getElementById("pause-feedback");
-      if (fb) {
-        fb.style.display = "block";
-        fb.textContent = "Sende / aktiviere Test-Discord...";
-      }
-      fetch("/api/test-discord", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({})
-      })
-      .then(function(res) {
-        if (!res.ok) throw new Error("Static hosting fallback");
-        return res.json();
-      })
-      .then(function(data) {
-        if (fb) {
-          fb.style.display = "block";
-          fb.textContent = data.message || "Test-Discord wurde vorgemerkt!";
-        }
-        if (!data.has_webhook && fallbackUrl) {
-          window.open(fallbackUrl, "_blank", "noopener,noreferrer");
-        }
       })
       .catch(function() {
         if (fallbackUrl) {
